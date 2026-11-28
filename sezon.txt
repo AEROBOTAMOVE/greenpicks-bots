@@ -5,58 +5,54 @@
 🏈 НФЛ                    ❌ ИЗТОЧНИКЪТ МЪЛЧИ (1 провалени заявки) — това НЕ значи, че сезон няма
 
    ℹ football/college-football не приема период — питах за един ден (2026-11-28).
-🏈 NCAA амер. футбол      тръгва 28.11 · след 0 дни
-   първа седмица (28.11-04.12): 25 мача · цена за 19 (76%)
-   🔴 закованото 29.08 РАЗМИНАВА с живото 28.11 — мерено 25.08.2026, провери източника
-   без цена, примери: Colorado Buffaloes - UCF Knights · Florida International Panthers - Sam Houston Bearkats · Georgia State Panthers - Louisiana Ragin' Cajuns
-   същата стая · predictor го знае вече (AMF_LEAGUES)
+🏈 NCAA амер. футбол      ❌ ИЗТОЧНИКЪТ МЪЛЧИ (1 провалени заявки) — това НЕ значи, че сезон няма
 
 🏒 НХЛ                    тръгва 28.11 · след 0 дни
-   първа седмица (28.11-04.12): 49 мача · цена за 1 (2%)
+   първа седмица (28.11-04.12): 48 мача · цена за 13 (27%)
    🔴 закованото 29.09 РАЗМИНАВА с живото 28.11 — мерено 25.08.2026, провери източника
    НХЛ обявява regularSeasonStartDate=2026-09-29 · nextStartDate НЕ Е това (вж. nhl_start)
-   без цена, примери: Carolina Hurricanes - Ottawa Senators · Colorado Avalanche - San Jose Sharks · Dallas Stars - Utah Mammoth
+   без цена, примери: Boston Bruins - Vancouver Canucks · Chicago Blackhawks - Minnesota Wild · Nashville Predators - Ottawa Senators
    стая 1961 · predictor го знае вече (hockey_fixtures)
 
    ℹ hockey/mens-college-hockey не приема период — питах за един ден (2026-11-28).
 🏒 NCAA хокей, мъже       тръгва 28.11 · след 0 дни
-   първа седмица (28.11-04.12): 22 мача · цена за 0 (0%)
+   първа седмица (28.11-04.12): 13 мача · цена за 0 (0%)
    🔴 закованото 02.10 РАЗМИНАВА с живото 28.11 — мерено 25.08.2026, провери източника
-   без цена, примери: Army Black Knights - Rensselaer Engineers · Bentley Falcons - Long Island University Long Island University · Boston University Terriers - Denver Pioneers
+   без цена, примери: Boston University Terriers - Denver Pioneers · Arizona State Sun Devils - Alaska Anchorage Seawolves · Clarkson Golden Knights - Merrimack Warriors
    🔴 predictor НЯМА такъв източник — hockey_fixtures чете само НХЛ
 
    ℹ hockey/womens-college-hockey не приема период — питах за един ден (2026-11-28).
 🏒 NCAA хокей, жени       тръгва 28.11 · след 0 дни
-   първа седмица (28.11-04.12): 15 мача · цена за 0 (0%)
+   първа седмица (28.11-04.12): 1 мача · цена за 0 (0%)
    🔴 закованото 18.09 РАЗМИНАВА с живото 28.11 — мерено 25.08.2026, провери източника
-   без цена, примери: Bemidji State Beavers - Lindenwood Lions · Clarkson Golden Knights - Syracuse Orange · Cornell Big Red - Northeastern Huskies
+   без цена, примери: Quinnipiac Bobcats - UConn Huskies
    🔴 predictor НЯМА такъв източник; и моделът иска таблица, каквато няма
 
    ℹ basketball/nba не приема период — питах за един ден (2026-11-28).
 🏀 НБА                    тръгва 28.11 · след 0 дни
-   първа седмица (28.11-04.12): 5 мача · цена за 0 (0%)
+   първа седмица (28.11-04.12): 4 мача · цена за 0 (0%)
    🔴 закованото 20.10 РАЗМИНАВА с живото 28.11 — мерено 25.08.2026, провери източника
    стая на баскетбола · predictor го знае (BASK_LEAGUES)
 
    ℹ basketball/mens-college-basketball не приема период — питах за един ден (2026-11-28).
-🏀 NCAA баскетбол, мъже   тръгва 28.11 · след 0 дни
-   първа седмица (28.11-04.12): 76 мача · цена за 0 (0%)
-   🔴 закованото 02.11 РАЗМИНАВА с живото 28.11 — мерено 25.08.2026, провери източника
+🏀 NCAA баскетбол, мъже   тръгва 29.11 · след 1 дни
+   първа седмица (29.11-05.12): 1 мача · цена за 0 (0%)
+   🔴 закованото 02.11 РАЗМИНАВА с живото 29.11 — мерено 25.08.2026, провери източника
    тръгва началото на ноември · predictor го знае (BASK_LEAGUES)
 
    ℹ basketball/nba-development не приема период — питах за един ден (2026-11-28).
 🏀 G-лига                 тръгва 28.11 · след 0 дни
-   първа седмица (28.11-04.12): 8 мача · цена за 0 (0%)
+   първа седмица (28.11-04.12): 6 мача · цена за 0 (0%)
    🔴 закованото 07.11 РАЗМИНАВА с живото 28.11 — мерено 25.08.2026, провери източника
    в BASK_LEAGUES е, но е тънък пазар — не вдига важна тревога
 
 🔴 ДВАТА ДЕФЕКТА ПРЕДИ ОТВАРЯНЕТО
    ✅ 1 · hockey_fixtures без home_en
-      hockey_fixtures пази home_en=Golden Knights
+      hockey_fixtures пази home_en=Panthers
    ❌ 2 · BG_NAME яде хокейните имена
       1 от 32 прякора стават кирилица: Rangers -> Рейнджърс
    ЦЕНАТА НА ДВАТА ДЕФЕКТА (симулация с техния пазар, наши имена):
-      4 от 49 мача в първата седмица на НХЛ остават без цена
+      4 от 48 мача в първата седмица на НХЛ остават без цена
         · Flyers - Islanders
         · Kraken - Stars
         · Flyers - Islanders
@@ -70,9 +66,9 @@
    PREDICT_IZKL=""                — връща и двата спорта
    PREDICT_IZKL="hockey"          — само американският футбол
    PREDICT_IZKL="amfootball"      — само хокеят
-   Първата дата, на която стая ще е празна без това: 28.11 (🏈 NCAA амер. футбол)
+   Първата дата, на която стая ще е празна без това: 28.11 (🏒 НХЛ)
 
-заявки: 26 мои (7 провалени) + 4 на pinnacle
+заявки: 26 мои (7 провалени) + 3 на pinnacle
    провал: https://site.api.espn.com/apis/site/v2/sports/football/nfl/s -> HTTP Error 400: Bad Request
    провал: https://site.api.espn.com/apis/site/v2/sports/football/colle -> HTTP Error 400: Bad Request
    провал: https://site.api.espn.com/apis/site/v2/sports/hockey/mens-co -> HTTP Error 400: Bad Request
