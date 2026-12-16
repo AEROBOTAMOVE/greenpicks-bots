@@ -11,10 +11,10 @@
    същата стая · predictor го знае вече (AMF_LEAGUES)
 
 🏒 НХЛ                    тръгва 16.12 · след 0 дни
-   първа седмица (16.12-22.12): 54 мача · цена за 4 (7%)
+   първа седмица (16.12-22.12): 54 мача · цена за 11 (20%)
    🔴 закованото 29.09 РАЗМИНАВА с живото 16.12 — мерено 25.08.2026, провери източника
    НХЛ обявява regularSeasonStartDate=2026-09-29 · nextStartDate НЕ Е това (вж. nhl_start)
-   без цена, примери: Boston Bruins - St. Louis Blues · Columbus Blue Jackets - Seattle Kraken · Edmonton Oilers - Dallas Stars
+   без цена, примери: Tampa Bay Lightning - Calgary Flames · Buffalo Sabres - Montréal Canadiens · Colorado Avalanche - Carolina Hurricanes
    стая 1961 · predictor го знае вече (hockey_fixtures)
 
    ℹ hockey/mens-college-hockey не приема период — питах за един ден (2026-12-16).
