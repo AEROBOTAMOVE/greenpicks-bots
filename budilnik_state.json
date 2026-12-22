@@ -1,9 +1,5 @@
 {
  "ocenitel": {
-  "2026-12-14|vecher": {
-   "opiti": 1,
-   "posleden": "2026-12-15 04:23"
-  },
   "2026-12-15|vecher": {
    "opiti": 1,
    "posleden": "2026-12-15 23:56"
@@ -23,8 +19,12 @@
   "2026-12-21|obed": {
    "opiti": 1,
    "posleden": "2026-12-21 17:56"
+  },
+  "2026-12-22|vecher": {
+   "opiti": 1,
+   "posleden": "2026-12-23 00:29"
   }
  },
- "posleden_opit": "2026-12-21 17:56",
+ "posleden_opit": "2026-12-23 00:29",
  "ravnosmetki": {}
 }
